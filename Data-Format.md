@@ -5,7 +5,7 @@ Here is a provisional list of the quantities we would like to have in the output
 * `ENERGY` (KeV): Reconstructed energy of the event
 * `ABSORPTION_X` (mm): Reconstructed absorption x coordinate for the event
 * `ABSORPTION_Y` (mm): Reconstructed absorption y coordinate for the event
-* `EMISSION_ANGLE` (degrees): reconstructed emission angle of the photoelectron
+* `POLARIZATION_ANGLE` (degrees): reconstructed emission angle of the photoelectron
 * `RA` (degrees): Reconstructed direction of the event in Right Ascension
 * `DEC` (degrees): Reconstructed direction of the event in Declination
 * `L` (degrees): Reconstructed direction of the event in Galactic Longitude
@@ -24,6 +24,8 @@ And, for simulated data, we obviously like to have:
 * `MC_ENERGY` (KeV): Monte Carlo energy of the event
 * `MC_ABSORPTION_X` (mm): Monte Carlo absorption x coordinate for the event
 * `MC_ABSORPTION_Y` (mm): Monte Carlo absorption y coordinate for the event
+* `MC_POLARIZATION_ANGLE` (degrees): polarization  angle of the photon emitted by the source
+* `MC_SRC_ID` (number,number): ID of the source, ID of the component
 * `MC_RA` (degrees): Monte Carlo direction of the event in Right Ascension
 * `MC_DEC` (degrees): Monte Carlo direction of the event in Declination
 * `MC_L` (degrees): Monte Carlo direction of the event in Galactic Longitude
