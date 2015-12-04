@@ -32,7 +32,7 @@ Cloning the reprository is as easy as typing
     Please make sure you have the correct access rights
     and the repository exists.
 
-that simply means that you have to exchange you public SSH key with the server. In order to do that, click on your github username on the top-right of the github webpage, select "Edit profile", "SSH keys", "Add SSH key" and paste in the form the content of the local (i.e. on the machine you are cloning the repository into) ~/.ssh/id_rsa.pub file.
+that simply means that you have to exchange you public SSH key with the server. In order to do that, click on your github profile icon on the top-right of the github webpage, select "Edit profile", "SSH keys" (on the left-hand side "Personal setting" menu), "Add SSH key" and paste in the form the content of the local (i.e. on the machine you are cloning the repository into) ~/.ssh/id_rsa.pub file.
 
 If you don't have a public ssh key, you can generate it by typing
 
