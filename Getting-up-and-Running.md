@@ -1,0 +1,46 @@
+### Prerequisites
+
+The package is based on the Python scripting language and the [SciPy Python-based ecosystem](http://www.scipy.org/). You will need a working Python installation including the [SciPy library](http://www.scipy.org/scipylib/index.html) and [matplotlib](http://matplotlib.org/).
+
+
+### Getting up and running with github
+
+[git](http://git-scm.com/) is a distributed version control system and [github](https://github.com/) is the web hosting service that we use to develop and maintain ximpol.
+
+You will need to register to github and ask [Luca Baldini](mailto:luca.baldini@pi.infn.it) to be granted write-access to the repository.
+
+[here](http://git-scm.com/doc) is the entry point for the git documentation, in case you want to have a feeling of what git is doing and how you use it.
+
+Mind that, in order to be able to push back changes to the remote repository you will need to tell git on your machine who you are, i.e.:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+
+
+### Cloning the repository - GNU/Linux
+
+Cloning the reprository is as easy as typing
+
+    git clone git@github.com:lucabaldini/ximpol.git
+
+If you get an error message along the lines of
+
+    Permission denied (publickey).
+    fatal: Could not read from remote repository.
+
+    Please make sure you have the correct access rights
+    and the repository exists.
+
+that simply means that you have to exchange you public SSH key with the server. In order to do that, click on your github username on the top-right of the github webpage, select "Edit profile", "SSH keys", "Add SSH key" and paste in the form the content of the local (i.e. on the machine you are cloning the repository into) ~/.ssh/id_rsa.pub file.
+
+If you don't have a public ssh key, you can generate it by typing
+
+    ssh-keygen
+
+(press ENTER a couple of times and here is you public key in ~/.ssh/id_rsa.pub)
+
+
+### Cloning the repository - Windows
+
+Instructions are coming.
