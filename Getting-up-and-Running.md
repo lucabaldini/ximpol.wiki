@@ -18,13 +18,13 @@ Mind that, in order to be able to push back changes to the remote repository you
 
 
 
-### Cloning the repository - GNU/Linux
+### Cloning the repository - GNU/Linux and Mac OS
 
 Cloning the reprository is as easy as typing
 
     git clone git@github.com:lucabaldini/ximpol.git
 
-If you get an error message along the lines of
+(mind this will create a `ximpol` folder in the current directory, so `cd` to the appropriate place in your filesystem first). If you get an error message along the lines of
 
     Permission denied (publickey).
     fatal: Could not read from remote repository.
