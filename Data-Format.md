@@ -5,6 +5,7 @@ Here is a provisional list of the quantities we would like to have in the output
 * `ENERGY` (KeV): Reconstructed energy of the event
 * `ABSORPTION_X` (mm): Reconstructed absorption x coordinate for the event
 * `ABSORPTION_Y` (mm): Reconstructed absorption y coordinate for the event
+* `EMISSION_ANGLE` (degrees): reconstructed emission angle of the photoelectron
 * `RA` (degrees): Reconstructed direction of the event in Right Ascension
 * `DEC` (degrees): Reconstructed direction of the event in Declination
 * `L` (degrees): Reconstructed direction of the event in Galactic Longitude
