@@ -44,3 +44,13 @@ If you don't have a public ssh key, you can generate it by typing
 ### Cloning the repository - Windows
 
 Instructions are coming.
+
+
+### Environment
+
+You have to make sure that the folder containing the repository (i.e., the parent folder of the `ximpol` folder) is included in the `$PYTHONPATH` environmental variable.
+
+You might also want to add `ximpol/bin` to the `$PATH` environmental variable, so that you have the executables off hand. Here is an example:
+
+    export PYTHONPATH=/data/work/xipe:$PYTHONPATH
+    export PATH=/data/work/xipe/ximpol/bin:$PATH
