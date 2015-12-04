@@ -7,9 +7,7 @@ The package is based on the Python scripting language and the [SciPy Python-base
 
 [git](http://git-scm.com/) is a distributed version control system and [github](https://github.com/) is the web hosting service that we use to develop and maintain ximpol.
 
-You will need to register to github and ask [Luca Baldini](mailto:luca.baldini@pi.infn.it) to be granted write-access to the repository.
-
-[here](http://git-scm.com/doc) is the entry point for the git documentation, in case you want to have a feeling of what git is doing and how you use it.
+You will need to register to github and ask [Luca Baldini](mailto:luca.baldini@pi.infn.it) to be granted write-access to the repository. [Here](http://git-scm.com/doc) is the entry point for the git documentation, in case you want to have a feeling of what git is doing and how you use it.
 
 Mind that, in order to be able to push back changes to the remote repository you will need to tell git on your machine who you are, i.e.:
 
