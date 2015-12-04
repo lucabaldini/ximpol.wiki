@@ -2,6 +2,8 @@
 
 The package is based on the Python scripting language and the [SciPy Python-based ecosystem](http://www.scipy.org/). You will need a working Python installation including the [SciPy library](http://www.scipy.org/scipylib/index.html) and [matplotlib](http://matplotlib.org/).
 
+ximpol also uses [Astropy](http://www.astropy.org/) for a few things (most notably the [astropy.io.fits](http://docs.astropy.org/en/stable/io/fits/index.html) module for manipulating FITS files), so you'll need that as well.
+
 
 ### Getting up and running with github
 
