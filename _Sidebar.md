@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Getting up and Running](Getting up and Running)
 * [Source Models](Source Models)
     * [Spectral Models](Spectral Models)
     * [Spatial Models](Spatial Models)
@@ -9,6 +10,5 @@
     * [Energy Dispersion](Energy Dispersion)
     * [Modulation Factor](Modulation Factor)
 * [Pointing History](Pointing History)
-* Code Setup
 * Code Development
 * [Bibliography](Bibliography)
