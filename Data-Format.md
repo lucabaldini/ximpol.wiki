@@ -1,6 +1,6 @@
 Here is a provisional list of the quantities we would like to have in the output FITS file.
 
-* ENERGY (KeV): Reconstructed energy of the event
+* `ENERGY` (KeV): Reconstructed energy of the event
 * ABSORPTION_X (mm): Reconstructed absorption x coordinate for the event
 * ABSORPTION_Y (mm): Reconstructed absorption y coordinate for the event
 * RA (degrees): Reconstructed direction of the event in Right Ascension
