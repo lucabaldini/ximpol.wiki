@@ -1,1 +1,1 @@
-TBD
+* Martin C. Weisskopf, Ronald F. Elsner, Stephen L. O'Dell, _On understanding the figures of merit for detection and measurement of x-ray polarization_, SPIE conference proceedings **7732** 13, [arXiv 1006.3711](http://arxiv.org/abs/1006.3711)
