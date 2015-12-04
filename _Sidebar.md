@@ -3,7 +3,7 @@
     * [Spectral Models](Spectral Models)
     * [Spatial Models](Spatial Models)
     * [Timing Models](Timing Models)
-* [Instrument Response Functions](Instrument Response Functions)
+* [Response Functions](Instrument Response Functions)
     * Effective Area
     * Point-Spread Function
     * Energy Dispersion
