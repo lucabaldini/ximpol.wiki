@@ -1,0 +1,1 @@
+New to git and all that? See [here](Getting up and Running). Want to be added as a collaborator? Write to [Luca B.](mailto:luca.baldini@pi.infn.it).
