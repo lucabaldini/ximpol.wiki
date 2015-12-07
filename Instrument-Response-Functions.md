@@ -1,4 +1,5 @@
 While most of the details about the format of the Instrument Response Functions (IRFs) need to be ironed out, we decided that:
+
 1. they will be written in FITS format and
 2. we should make an effort in using FITS keywords to keep track (within the IRF files) of what went into the generation (e.g., detector configuration and software version).
 
