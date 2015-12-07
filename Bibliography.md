@@ -1,5 +1,6 @@
 ### Statistics
 
+* Strohmayer, T. E. and Kallman, T. R [_On the Statistical Analysis of X-Ray Polarization Measurements_](http://arxiv.org/abs/1306.3885), ApJ **773**, 103 (2013)
 * M. C. Weisskopf, R. F. Elsner, S. L. O'Dell, [_On understanding the figures of merit for detection and measurement of x-ray polarization_](http://arxiv.org/abs/1006.3711), Proc. SPIE **7732** 13
 * R. F. Elsner, S. L. O'Dell, M. C. Weisskopf, [_Measuring x-ray polarization in the presence of systematic effects: Known background_](http://arxiv.org/abs/1208.0610), Proc. SPIE
 * J. E. Vaillancourt, [_Placing Confidence Limits on Polarization Measurements_](http://arxiv.org/abs/astro-ph/0603110), Publ. Astron. Soc. Pac. **118** 1340 (2006)
