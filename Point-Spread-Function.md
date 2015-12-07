@@ -1,1 +1,1 @@
-TBD
+The baseline is to use a King function as defined in [Fabiani S. et al, 2014](http://arxiv.org/abs/1403.7200).
