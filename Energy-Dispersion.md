@@ -1,1 +1,1 @@
-The energy resolution of the GPD is measured and we shall assume a gaussian profile with the FWHM varying as a function of the energy as parametrized in [eres_fwhm_hedme8020_1atm_1cm.asc](../blob/master/detector/data/eres_fwhm_hedme8020_1atm_1cm.asc)
+The energy resolution of the GPD is measured and we shall assume a gaussian profile with the FWHM varying as a function of the energy as parametrized in the file [eres_fwhm_hedme8020_1atm_1cm.asc](../blob/master/detector/data/eres_fwhm_hedme8020_1atm_1cm.asc).
