@@ -1,1 +1,1 @@
-TBD
+The modulation factor as a function of the energy for the relevant GPD configuration is tabulated in [modfact_hedme8020_1atm_1cm_mng.asc](../blob/master/detector/data/modfact_hedme8020_1atm_1cm_mng.asc).
