@@ -1,5 +1,4 @@
 * [Home](Home)
-* [Getting up and Running](Getting up and Running)
 * [Source Models](Source Models)
     * [Spectral Models](Spectral Models)
     * [Spatial Models](Spatial Models)
